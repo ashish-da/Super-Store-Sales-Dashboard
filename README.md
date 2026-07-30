@@ -34,16 +34,20 @@ The dashboard enables business users to monitor KPIs, analyze customer behavior,
 
 ## 📂 Project Structure
 Dashboard.pbix
+
 README.md
+
 End to End Documentation.docx
 
 Overview.JPG
+
 Performance Insight.JPG
+
 Customer Reviews.JPG
+
 Sales Insight.JPG
 
 SuperStore_Raw_Data.csv
-
 
 ---
 
