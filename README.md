@@ -1,146 +1,298 @@
 # 📊 Super Store Sales Dashboard | End-to-End Power BI Project
 
-## 📌 Project Overview
-
-This project is an end-to-end Business Intelligence solution built in Power BI to analyze Super Store sales data and transform raw business data into actionable insights.
-
-The dashboard enables business users to monitor KPIs, analyze customer behavior, evaluate product performance, understand shipping trends, and support strategic decision-making through interactive reports.
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Measures-blue)
+![Power Query](https://img.shields.io/badge/Power%20Query-ETL-success)
+![Excel](https://img.shields.io/badge/Excel-Dataset-217346?logo=microsoftexcel)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 
 ---
 
-## 🚀 Project Highlights
+## 📌 Project Overview
 
-✔ Data Cleaning using Power Query
+This project is a complete **End-to-End Business Intelligence solution** developed using **Microsoft Power BI**. It transforms raw Super Store sales data into an interactive dashboard that enables stakeholders to monitor sales performance, evaluate customer behavior, analyze product profitability, and support strategic business decisions.
 
-✔ Data Modeling
+The project covers the complete analytics workflow—from **data cleaning and transformation** to **data modeling, DAX calculations, KPI development, dashboard design, and business storytelling**.
 
-✔ DAX Measures & Calculations
+---
+
+# 🚀 Dashboard Preview
+
+## 🏠 Overview Dashboard
+
+<img src="Overview 1.JPG" width="100%">
+
+---
+
+## 📈 Performance Insight
+
+<img src="performance insight 2.JPG" width="100%">
+
+---
+
+## 👥 Customer Review
+
+<img src="customer reviews 3.JPG" width="100%">
+
+---
+
+## 💰 Sales Insight
+
+<img src="sales insights 4.JPG" width="100%">
+
+---
+
+# 🎯 Business Objectives
+
+The dashboard was designed to answer important business questions such as:
+
+- Which customers generate the highest revenue?
+- Which products contribute the most sales?
+- Which shipping mode performs best?
+- Which customer segment is most profitable?
+- Which states generate the highest revenue?
+- How has sales changed over time?
+- What are the overall business KPIs?
+
+---
+
+# 📊 Key Performance Indicators
+
+| KPI | Value |
+|------|-------|
+| 💰 Total Sales | **$315.5M** |
+| 👥 Total Customers | **2,000** |
+| 📦 Average Shipping Duration | **4.07 Days** |
+| 💵 Average Sales | **$138.6K** |
+
+---
+
+# 📈 Dashboard Features
+
+✔ Executive KPI Dashboard
 
 ✔ Interactive Navigation
 
-✔ KPI Dashboard
+✔ Dynamic Filters & Slicers
 
-✔ Customer Analytics
+✔ Customer Analysis
 
 ✔ Product Performance Analysis
 
-✔ Regional Sales Insights
+✔ Regional Sales Analysis
 
 ✔ Shipping Performance
 
-✔ Executive Reporting
+✔ Time-Series Analysis
+
+✔ Sales Target Monitoring
+
+✔ Cross Filtering
+
+✔ Business Storytelling
 
 ---
 
-## 📂 Project Structure
-Dashboard.pbix
+# 📄 Dashboard Pages
 
-README.md
+## 1️⃣ Overview
 
-End to End Documentation.docx
-
-Overview.JPG
-
-Performance Insight.JPG
-
-Customer Reviews.JPG
-
-Sales Insight.JPG
-
-SuperStore_Raw_Data.csv
+- Business KPIs
+- Sales Trend
+- Shipping Analysis
+- Top States
+- Top Products
+- Sub-Category Performance
 
 ---
 
-## 🛠 Tools Used
+## 2️⃣ Performance Insight
 
-- Power BI
-- Power Query
-- DAX
-- Excel / CSV
-
----
-
-## 📊 Dashboard Pages
-
-### 1️⃣ Overview
-
-- Revenue KPIs
-- Customer KPIs
-- Shipping KPIs
-- Product Performance
-- State Analysis
-
----
-
-### 2️⃣ Performance Insight
-
-- Customer Analysis
-- Category Performance
-- City Performance
+- Sales by Customer
+- Customer Category Analysis
+- Customer City Analysis
 - Customer Contribution
+- Product Category Comparison
 
 ---
 
-### 3️⃣ Customer Review
+## 3️⃣ Customer Review
 
-- Segment Analysis
-- Ship Mode Analysis
-- Product Analysis
-- Sub-category Distribution
+- Sales by Segment
+- Sales by Ship Mode
+- Product Performance
+- Segment-wise Contribution
+- Product Distribution
 
 ---
 
-### 4️⃣ Sales Insight
+## 4️⃣ Sales Insight
 
-- Sales Target
+- Sales Target Gauge
 - Regional Performance
 - Customer Sales Table
 - Ship Mode Treemap
+- Yearly Sales Comparison
 
 ---
 
-## 📈 Business Insights
+# 💡 Key Business Insights
 
-- Generated $315.5M in total sales.
-- Consumer segment contributes the highest revenue.
-- Standard Class dominates shipping.
+### 📌 Customer Insights
+
+- Consumer Segment contributes the highest overall revenue.
+- A small number of customers generate a significant share of total sales.
+- High-value customers can be targeted for loyalty programs.
+
+---
+
+### 📌 Product Insights
+
 - Phones are the highest-selling sub-category.
-- Texas leads average sales performance.
-- Top customers contribute a significant share of revenue.
+- Storage and Tables perform consistently well.
+- Supplies contribute the lowest revenue.
 
 ---
 
-## 📌 Skills Demonstrated
+### 📌 Shipping Insights
+
+- Standard Class dominates overall shipments.
+- Same Day shipping has the lowest usage.
+- Average delivery duration is approximately **4 days**.
+
+---
+
+### 📌 Regional Insights
+
+- Texas generates the highest average sales.
+- Regional sales vary considerably across different locations.
+
+---
+
+### 📌 Business Recommendations
+
+- Increase focus on top-performing customers.
+- Improve marketing for low-performing categories.
+- Optimize shipping costs.
+- Expand successful strategies into lower-performing regions.
+- Monitor yearly sales trends for forecasting.
+
+---
+
+# 🛠 Tech Stack
+
+| Tool | Purpose |
+|------|----------|
+| Power BI Desktop | Dashboard Development |
+| Power Query | Data Cleaning & ETL |
+| DAX | Measures & Calculations |
+| Excel | Data Source |
+| Data Modeling | Relationship Management |
+
+---
+
+# 📂 Repository Structure
+
+```
+📁 Super Store Sales Dashboard
+│
+├── 📊 sales_project.pbix
+├── 📘 Documentation.docx
+├── 📄 README.md
+│
+├── 📈 Overview 1.JPG
+├── 📈 performance insight 2.JPG
+├── 📈 customer reviews 3.JPG
+├── 📈 sales insights 4.JPG
+│
+├── 📂 Superstore Sales Dashboard.xlsx
+└── 📂 Superstore Sales Raw Dataset.xlsx
+```
+
+---
+
+# 🎯 Skills Demonstrated
 
 - Data Cleaning
+- Data Transformation
 - Data Modeling
-- DAX
+- DAX Measures
 - KPI Design
 - Interactive Reporting
 - Dashboard Design
 - Business Intelligence
-- Data Storytelling
+- Data Visualization
+- Analytical Thinking
+- Business Storytelling
 
 ---
 
-## 📷 Dashboard Preview
+# 📚 Project Workflow
 
-(Add screenshots here)
-
-Overview
-
-Performance Insight
-
-Customer Review
-
-Sales Insight
+```
+Raw Dataset
+      │
+      ▼
+Power Query (Cleaning)
+      │
+      ▼
+Data Modeling
+      │
+      ▼
+DAX Measures
+      │
+      ▼
+Interactive Dashboard
+      │
+      ▼
+Business Insights
+      │
+      ▼
+Decision Making
+```
 
 ---
 
-## ⭐ Author
+# 📌 Files Included
 
-Ashish Rawat
+| File | Description |
+|------|-------------|
+| sales_project.pbix | Power BI Dashboard |
+| Documentation.docx | Complete Project Documentation |
+| Superstore Sales Dashboard.xlsx | Processed Dashboard Dataset |
+| Superstore Sales Raw Dataset.xlsx | Original Raw Dataset |
+| Overview 1.JPG | Overview Dashboard Screenshot |
+| performance insight 2.JPG | Performance Dashboard Screenshot |
+| customer reviews 3.JPG | Customer Dashboard Screenshot |
+| sales insights 4.JPG | Sales Dashboard Screenshot |
 
-Data Analyst | SQL | Power BI | Excel | Python
+---
 
-If you like this project, don't forget to ⭐ the repository.
+# 👨‍💻 About Me
+
+**Ashish Rawat**
+
+Aspiring Data Analyst passionate about transforming raw data into meaningful business insights using:
+
+- 📊 Power BI
+- 🗄 SQL
+- 📈 Excel
+- 🐍 Python
+
+I'm continuously building end-to-end analytics projects to strengthen my Business Intelligence and Data Analytics skills.
+
+---
+
+## ⭐ Support
+
+If you found this project helpful or insightful:
+
+⭐ Star this repository
+
+🍴 Fork the repository
+
+💬 Share your feedback
+
+---
+
+> **"Turning raw data into actionable business insights through interactive dashboards."**
